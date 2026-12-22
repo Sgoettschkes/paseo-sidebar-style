@@ -1,0 +1,9 @@
+{
+  "id": "sidebar-style",
+  "name": "Sidebar style",
+  "description": "Personal restyling of Paseo's default sidebar",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.22.2"
+  }
+}
